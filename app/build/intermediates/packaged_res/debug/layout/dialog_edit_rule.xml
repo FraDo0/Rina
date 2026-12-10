@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    XML hybrid example: a form dialog for adding/editing a routing rule.
+    Inflated via AlertDialog; the host Compose screen wires up the result.
+
+    Uses plain Android widgets (no Material Components dependency) so the
+    layout can be inflated anywhere without extra deps.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Action"
+        android:textStyle="bold"
+        android:textSize="13sp"
+        android:layout_marginBottom="4dp" />
+
+    <Spinner
+        android:id="@+id/spinner_action"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:entries="@array/rule_actions" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Type"
+        android:textStyle="bold"
+        android:textSize="13sp"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="4dp" />
+
+    <Spinner
+        android:id="@+id/spinner_type"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:entries="@array/rule_types" />
+
+    <EditText
+        android:id="@+id/edit_value"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Domain or IP / CIDR"
+        android:inputType="text"
+        android:singleLine="true"
+        android:layout_marginTop="12dp" />
+
+</LinearLayout>

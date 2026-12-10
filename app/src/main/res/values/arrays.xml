@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="rule_actions">
+        <item>Direct</item>
+        <item>Proxy</item>
+        <item>Block</item>
+    </string-array>
+
+    <string-array name="rule_types">
+        <item>Domain</item>
+        <item>Domain suffix</item>
+        <item>IP / CIDR</item>
+    </string-array>
+
+    <string-array name="dns_modes">
+        <item>Local resolution</item>
+        <item>Resolve via SOCKS5</item>
+        <item>Custom DNS server</item>
+    </string-array>
+
+    <string-array name="profile_presets">
+        <item>Normal</item>
+        <item>Gaming</item>
+        <item>Browser</item>
+        <item>Custom</item>
+    </string-array>
+</resources>

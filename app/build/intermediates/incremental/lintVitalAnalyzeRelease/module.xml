@@ -1,0 +1,19 @@
+<lint-module
+    format="1"
+    dir="M:\Apps\AndroidProxyApp\AndroidProxyApp\app"
+    name=":app"
+    type="APP"
+    maven="AndroidProxyApp:app:"
+    agpVersion="8.2.2"
+    buildFolder="build"
+    bootClassPath="C:\Users\Francis Bayanado\AppData\Local\Android\Sdk\platforms\android-34\android.jar;C:\Users\Francis Bayanado\AppData\Local\Android\Sdk\build-tools\34.0.0\core-lambda-stubs.jar"
+    javaSourceLevel="17"
+    compileTarget="android-34"
+    neverShrinking="true">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="release"/>
+</lint-module>

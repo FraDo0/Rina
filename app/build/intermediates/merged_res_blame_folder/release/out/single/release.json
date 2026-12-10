@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "com.proxyapp-merged_res-53:/xml_backup_rules.xml.flat",
+        "source": "com.proxyapp-main-54:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.proxyapp-merged_res-53:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.proxyapp-main-54:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.proxyapp-merged_res-53:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.proxyapp-main-54:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.proxyapp-merged_res-53:/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "com.proxyapp-main-54:/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.proxyapp-merged_res-53:/drawable_ic_notification.png.flat",
+        "source": "com.proxyapp-main-54:/drawable/ic_notification.png"
+    },
+    {
+        "merged": "com.proxyapp-merged_res-53:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.proxyapp-main-54:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.proxyapp-merged_res-53:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "com.proxyapp-main-54:/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.proxyapp-merged_res-53:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.proxyapp-main-54:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.proxyapp-merged_res-53:/xml_data_extraction_rules.xml.flat",
+        "source": "com.proxyapp-main-54:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.proxyapp-merged_res-53:/layout_dialog_edit_rule.xml.flat",
+        "source": "com.proxyapp-main-54:/layout/dialog_edit_rule.xml"
+    },
+    {
+        "merged": "com.proxyapp-merged_res-53:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.proxyapp-main-54:/mipmap-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.proxyapp-merged_res-53:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.proxyapp-main-54:/mipmap-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.proxyapp-merged_res-53:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.proxyapp-main-54:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.proxyapp-merged_res-53:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.proxyapp-main-54:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.proxyapp-merged_res-53:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.proxyapp-main-54:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.proxyapp-merged_res-53:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.proxyapp-main-54:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.proxyapp-merged_res-53:/layout_notification_proxy.xml.flat",
+        "source": "com.proxyapp-main-54:/layout/notification_proxy.xml"
+    },
+    {
+        "merged": "com.proxyapp-merged_res-53:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.proxyapp-main-54:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.proxyapp-merged_res-53:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.proxyapp-main-54:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]
