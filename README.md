@@ -38,10 +38,10 @@ Internet
 
 ## Screenshots
 
-| | Dark (Onyx Gold) | Light (Paper Mono) |
+| | Dark (Obsidian) | Light (Emerald) |
 |---|---|---|
 | **Connected** | ![Dashboard connected, dark theme](docs/screenshots/dark2.png) | ![Dashboard connected, light theme](docs/screenshots/light2.png) |
-| **Stopped, live traffic** | ![Dashboard stopped, dark theme](docs/screenshots/dark1.png) | ![Dashboard stopped, light theme](docs/screenshots/light1.png) |
+| **Disconnected** | ![Dashboard stopped, dark theme](docs/screenshots/dark1.png) | ![Dashboard stopped, light theme](docs/screenshots/light1.png) |
 
 **Demo video (2 min):** [docs/rina-demo.mp4](docs/rina-demo.mp4)
 
