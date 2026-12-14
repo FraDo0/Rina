@@ -40,7 +40,7 @@ Internet
 
 | | Dark (Onyx Gold) | Light (Paper Mono) |
 |---|---|---|
-| **Connected** | ![Dashboard connected, dark theme](docs/screenshots/obsidian20disconnected.png) | ![Dashboard connected, light theme](docs/screenshots/ss1-light.jpg) |
+| **Connected** | ![Dashboard connected, dark theme](docs/screenshots/obsidian disconnected.png) | ![Dashboard connected, light theme](docs/screenshots/ss1-light.jpg) |
 | **Stopped, live traffic** | ![Dashboard stopped, dark theme](docs/screenshots/ss2-dark.jpg) | ![Dashboard stopped, light theme](docs/screenshots/ss2-light.jpg) |
 
 **Demo video (2 min):** [docs/rina-demo.mp4](docs/rina-demo.mp4)
